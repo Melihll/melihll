@@ -1,23 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:1E3A8A,100:2563EB&text=Melih%20Dereli&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Applied%20AI%20%7C%20Software%20Engineering%20%7C%20Data&descSize=18&descAlignY=57&animation=fadeIn" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=64748B&center=true&vCenter=true&width=700&lines=Building+AI-powered+products.;Turning+ideas+into+real+software.;Learning+by+building." />
-</a>
+<img src="./assets/melih-github-banner.gif" width="100%" alt="Melih Dereli — Applied AI and Software Engineering" />
 
 <br>
 
 <a href="https://www.linkedin.com/in/melihdrl">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 &nbsp;
 <a href="https://medium.com/@drlmelih8">
-<img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" />
+<img src="https://img.shields.io/badge/Medium-Articles-111111?style=for-the-badge&logo=medium&logoColor=white">
 </a>
 &nbsp;
 <a href="https://github.com/Melihll">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </div>
@@ -26,22 +22,22 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="52%" valign="top">
 
-### Hakkımda
+### About
 
 **Bandırma Onyedi Eylül Üniversitesi**
 Yönetim Bilişim Sistemleri — **4. Sınıf**
 
 Kariyerimi **Applied AI ve Software Engineering** kesişiminde geliştiriyorum.
 
-Yapay zeka ve veriyi gerçek, kullanılabilir ve sürdürülebilir yazılım ürünlerine dönüştürmeye odaklanıyorum.
+Yapay zeka, veri ve yazılım mühendisliğini bir araya getirerek gerçek kullanıcıların kullanabileceği ürünler geliştirmeye odaklanıyorum.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="48%" valign="top">
 
-### Şu anki odağım
+### Current Focus
 
 ```text
 Applied AI
@@ -52,26 +48,28 @@ Data & Machine Learning
 Product Engineering
 ```
 
-**Hedef:** Production seviyesinde güçlü ve ölçülebilir ürünler geliştirmek.
+**Build. Measure. Understand. Improve.**
 
 </td>
 </tr>
 </table>
 
+<br>
+
 <div align="center">
 
-## Tech Stack
+### Core Stack
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,supabase,docker,git,github&perline=11" />
+<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,supabase,docker,git,github&perline=10" />
 
 <br><br>
 
-<img src="https://img.shields.io/badge/LLM-0F172A?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square" />
-<img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square" />
-<img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square" />
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square" />
-<img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square" />
+<img src="https://img.shields.io/badge/LLM_Systems-0D1117?style=flat-square">
+<img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square">
+<img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square">
+<img src="https://img.shields.io/badge/Machine_Learning-0D1117?style=flat-square">
+<img src="https://img.shields.io/badge/Testing-0D1117?style=flat-square">
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square">
 
 </div>
 
@@ -86,11 +84,13 @@ Product Engineering
 
 ### KPSS Koçu
 
-**Adaptive study planning & AI coaching platform**
+**Adaptive Study Planning & AI Coaching**
 
-React · TypeScript · Supabase · PostgreSQL · RLS · Testing
+Gerçek çalışma süreçlerini; planlama, görev yönetimi, oturum takibi ve AI destekli koçluk altında birleştiren aktif ürün.
 
-[Repository →](https://github.com/Melihll/kpss)
+`React` `TypeScript` `Supabase` `PostgreSQL` `RLS` `Testing`
+
+[**Repository**](https://github.com/Melihll/kpss)
 
 </td>
 
@@ -98,11 +98,13 @@ React · TypeScript · Supabase · PostgreSQL · RLS · Testing
 
 ### MERCEK
 
-**AI-powered career intelligence platform**
+**AI Career Intelligence**
 
-Python · AI · Backend · Data · Career Intelligence
+İş ilanlarını ve kariyer hedeflerini analiz ederek adayın gelişim alanlarını anlamlandıran AI destekli kariyer platformu.
 
-[Repository →](https://github.com/Melihll/mercek-career)
+`Python` `AI` `Backend` `Data`
+
+[**Repository**](https://github.com/Melihll/mercek-career)
 
 </td>
 
@@ -114,11 +116,13 @@ Python · AI · Backend · Data · Career Intelligence
 
 ### RAGsherlock
 
-**Agentic RAG & retrieval system**
+**Agentic Retrieval System**
 
-LangGraph · RAG · FastAPI · Vector DB · LLM
+RAG, retrieval ve agent mimarilerini bir araya getiren LLM tabanlı sistem.
 
-[Repository →](https://github.com/Melihll/RAGsherlock)
+`LangGraph` `RAG` `FastAPI` `Vector DB`
+
+[**Repository**](https://github.com/Melihll/RAGsherlock)
 
 </td>
 
@@ -126,11 +130,13 @@ LangGraph · RAG · FastAPI · Vector DB · LLM
 
 ### F1 Pit Stop Prediction
 
-**Machine learning for race strategy prediction**
+**Machine Learning & Race Strategy**
 
-Python · XGBoost · Feature Engineering · ML
+Formula 1 yarış verilerinden pit-stop kararlarını tahmin etmeye yönelik uçtan uca ML çalışması.
 
-[Repository →](https://github.com/Melihll/f1-pitstop-prediction)
+`Python` `XGBoost` `Feature Engineering` `ML`
+
+[**Repository**](https://github.com/Melihll/f1-pitstop-prediction)
 
 </td>
 
@@ -141,12 +147,11 @@ Python · XGBoost · Feature Engineering · ML
 
 <div align="center">
 
-## GitHub
+### GitHub
 
-<p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Melihll&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Melihll&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+&nbsp;
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Melihll&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
-</p>
 
 </div>
 
@@ -154,26 +159,38 @@ Python · XGBoost · Feature Engineering · ML
 
 <table>
 <tr>
+
 <td width="65%" valign="middle">
 
-### Engineering mindset
+### Engineering Mindset
 
-**Build → Measure → Understand → Improve**
+> **Daha fazla teknoloji kullanmak yerine, kullandığım teknolojileri daha iyi anlamaya çalışıyorum.**
 
-Bir teknolojiyi yalnızca kullanmaya değil, arkasındaki mühendislik kararlarını anlamaya odaklanıyorum.
+Ürün geliştirirken yalnızca çalışan kod değil; **mimari, test edilebilirlik, güvenilirlik, veri modeli ve mühendislik kararları** üzerine odaklanıyorum.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-### Connect
+### Find Me
 
 [**LinkedIn**](https://www.linkedin.com/in/melihdrl)
+
 [**Medium**](https://medium.com/@drlmelih8)
+
 [**GitHub**](https://github.com/Melihll)
 
 </td>
+
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:1E3A8A,100:2563EB&section=footer" />
+<div align="center">
+
+<br>
+
+`Applied AI` · `Software Engineering` · `Data`
+
+**Melih Dereli**
+
+</div>
