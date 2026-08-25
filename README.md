@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./assets/melih-github-banner.gif" width="100%" alt="Melih Dereli — Applied AI and Software Engineering" />
+# Melih Dereli
+
+### Software · AI · Data
+
+**Building products to learn deeply.**
 
 <br>
 
 <a href="https://www.linkedin.com/in/melihdrl">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
 </a>
 &nbsp;
 <a href="https://medium.com/@drlmelih8">
-<img src="https://img.shields.io/badge/Medium-Articles-111111?style=for-the-badge&logo=medium&logoColor=white">
-</a>
-&nbsp;
-<a href="https://github.com/Melihll">
-<img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white">
 </a>
 
 </div>
@@ -22,58 +22,47 @@
 
 <table>
 <tr>
-<td width="52%" valign="top">
+<td width="55%" valign="top">
 
 ### About
 
-**Bandırma Onyedi Eylül Üniversitesi**
-Yönetim Bilişim Sistemleri — **4. Sınıf**
+Bandırma Onyedi Eylül Üniversitesi'nde **Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim.**
 
-Kariyerimi **Applied AI ve Software Engineering** kesişiminde geliştiriyorum.
+Yazılım, yapay zeka ve veri alanlarını birbirinden ayrı konular olarak değil, **gerçek ürünler geliştirirken birlikte öğrenmeye** çalışıyorum.
 
-Yapay zeka, veri ve yazılım mühendisliğini bir araya getirerek gerçek kullanıcıların kullanabileceği ürünler geliştirmeye odaklanıyorum.
+Bir projeyi yalnızca çalışır hale getirmek yerine; arkasındaki **mimariyi, veri modelini, test yaklaşımını ve teknik kararları** anlamaya odaklanıyorum.
 
 </td>
 
-<td width="48%" valign="top">
+<td width="45%" valign="top">
 
 ### Current Focus
 
 ```text
-Applied AI
-Software Engineering
-Backend Systems
-LLM / RAG
+Software Development
+AI & LLM Systems
 Data & Machine Learning
-Product Engineering
+Backend & Databases
+Testing & Architecture
 ```
 
-**Build. Measure. Understand. Improve.**
+**Currently building:** KPSS Koçu
 
 </td>
 </tr>
 </table>
 
-<br>
+---
 
 <div align="center">
 
-### Core Stack
+### Tools I Work With
 
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,supabase,docker,git,github&perline=10" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/LLM_Systems-0D1117?style=flat-square">
-<img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square">
-<img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square">
-<img src="https://img.shields.io/badge/Machine_Learning-0D1117?style=flat-square">
-<img src="https://img.shields.io/badge/Testing-0D1117?style=flat-square">
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square">
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,supabase,docker,git&perline=10">
 
 </div>
 
-<br>
+---
 
 ## Selected Work
 
@@ -84,13 +73,13 @@ Product Engineering
 
 ### KPSS Koçu
 
-**Adaptive Study Planning & AI Coaching**
+**Study Planning & Coaching Platform**
 
-Gerçek çalışma süreçlerini; planlama, görev yönetimi, oturum takibi ve AI destekli koçluk altında birleştiren aktif ürün.
+KPSS hazırlık sürecini planlama, görev yönetimi, çalışma oturumları ve AI destekli koçluk altında birleştiren aktif ürün.
 
-`React` `TypeScript` `Supabase` `PostgreSQL` `RLS` `Testing`
+`TypeScript` `React` `Supabase` `PostgreSQL`
 
-[**Repository**](https://github.com/Melihll/kpss)
+[View repository →](https://github.com/Melihll/kpss)
 
 </td>
 
@@ -98,13 +87,13 @@ Gerçek çalışma süreçlerini; planlama, görev yönetimi, oturum takibi ve A
 
 ### MERCEK
 
-**AI Career Intelligence**
+**AI-Powered Career Platform**
 
-İş ilanlarını ve kariyer hedeflerini analiz ederek adayın gelişim alanlarını anlamlandıran AI destekli kariyer platformu.
+İş ilanlarını ve kariyer hedeflerini analiz ederek gelişim alanlarını ve kariyer yolunu anlamlandırmayı amaçlayan sistem.
 
 `Python` `AI` `Backend` `Data`
 
-[**Repository**](https://github.com/Melihll/mercek-career)
+[View repository →](https://github.com/Melihll/mercek-career)
 
 </td>
 
@@ -116,13 +105,13 @@ Gerçek çalışma süreçlerini; planlama, görev yönetimi, oturum takibi ve A
 
 ### RAGsherlock
 
-**Agentic Retrieval System**
+**RAG & Agent Experiment**
 
-RAG, retrieval ve agent mimarilerini bir araya getiren LLM tabanlı sistem.
+Retrieval, vector search ve agent tabanlı LLM mimarilerini deneyimlemek için geliştirilen proje.
 
-`LangGraph` `RAG` `FastAPI` `Vector DB`
+`RAG` `LangGraph` `FastAPI` `LLM`
 
-[**Repository**](https://github.com/Melihll/RAGsherlock)
+[View repository →](https://github.com/Melihll/RAGsherlock)
 
 </td>
 
@@ -130,67 +119,32 @@ RAG, retrieval ve agent mimarilerini bir araya getiren LLM tabanlı sistem.
 
 ### F1 Pit Stop Prediction
 
-**Machine Learning & Race Strategy**
+**Machine Learning Project**
 
-Formula 1 yarış verilerinden pit-stop kararlarını tahmin etmeye yönelik uçtan uca ML çalışması.
+Formula 1 yarış verileri üzerinden pit-stop kararlarını tahmin etmeye yönelik makine öğrenmesi çalışması.
 
-`Python` `XGBoost` `Feature Engineering` `ML`
+`Python` `XGBoost` `Data Analysis` `ML`
 
-[**Repository**](https://github.com/Melihll/f1-pitstop-prediction)
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-### GitHub
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Melihll&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Melihll&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
-
-</div>
-
-<br>
-
-<table>
-<tr>
-
-<td width="65%" valign="middle">
-
-### Engineering Mindset
-
-> **Daha fazla teknoloji kullanmak yerine, kullandığım teknolojileri daha iyi anlamaya çalışıyorum.**
-
-Ürün geliştirirken yalnızca çalışan kod değil; **mimari, test edilebilirlik, güvenilirlik, veri modeli ve mühendislik kararları** üzerine odaklanıyorum.
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-### Find Me
-
-[**LinkedIn**](https://www.linkedin.com/in/melihdrl)
-
-[**Medium**](https://medium.com/@drlmelih8)
-
-[**GitHub**](https://github.com/Melihll)
+[View repository →](https://github.com/Melihll/f1-pitstop-prediction)
 
 </td>
 
 </tr>
 </table>
 
+---
+
 <div align="center">
+
+### What I'm Working Toward
+
+**Build → Understand → Improve → Ship**
+
+Gerçek ürünler geliştirerek daha iyi bir yazılımcı olmak,
+AI ve veriyi yazılımın doğal bir parçası olarak kullanmayı öğrenmek.
 
 <br>
 
-`Applied AI` · `Software Engineering` · `Data`
-
-**Melih Dereli**
+[LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8)
 
 </div>
