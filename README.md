@@ -4,49 +4,117 @@
 
 ### Software · AI · Data
 
-**Building products to learn deeply.**
+**Building products to understand systems deeply.**
 
-<br>
-
-<a href="https://www.linkedin.com/in/melihdrl">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-&nbsp;
-<a href="https://medium.com/@drlmelih8">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white">
-</a>
+[LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8)
 
 </div>
 
-<br>
+---
+
+## How I Build
+
+Ürün geliştirirken yalnızca çalışan bir özellik çıkarmaya değil, sistemin tamamının nasıl birlikte çalıştığını anlamaya odaklanıyorum.
+
+Bir projeyi mümkün olduğunca şu katmanlar üzerinden düşünmeye çalışıyorum:
+
+```mermaid
+flowchart LR
+    UI["Interface"]
+    APP["Application"]
+    DOMAIN["Domain"]
+    DATA["Data"]
+    AI["AI / Intelligence"]
+    QUALITY["Quality"]
+
+    UI --> APP
+    APP --> DOMAIN
+    DOMAIN --> DATA
+    APP --> AI
+
+    QUALITY -.-> UI
+    QUALITY -.-> APP
+    QUALITY -.-> DOMAIN
+    QUALITY -.-> DATA
+    QUALITY -.-> AI
+```
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="33%" valign="top">
 
-### About
+### Interface
 
-Bandırma Onyedi Eylül Üniversitesi'nde **Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim.**
+Kullanıcının sistemle etkileşim kurduğu katman.
 
-Yazılım, yapay zeka ve veri alanlarını birbirinden ayrı konular olarak değil, **gerçek ürünler geliştirirken birlikte öğrenmeye** çalışıyorum.
-
-Bir projeyi yalnızca çalışır hale getirmek yerine; arkasındaki **mimariyi, veri modelini, test yaklaşımını ve teknik kararları** anlamaya odaklanıyorum.
+`React`
+`Next.js`
+`TypeScript`
 
 </td>
 
-<td width="45%" valign="top">
+<td width="33%" valign="top">
 
-### Current Focus
+### Application
 
-```text
-Software Development
-AI & LLM Systems
-Data & Machine Learning
-Backend & Databases
-Testing & Architecture
-```
+Kullanıcı aksiyonlarını gerçek ürün akışlarına dönüştüren katman.
 
-**Currently building:** KPSS Koçu
+`APIs`
+`Authentication`
+`Business Flows`
+
+</td>
+
+<td width="33%" valign="top">
+
+### Domain
+
+Ürünün kurallarının ve davranışlarının yaşadığı yer.
+
+`Business Logic`
+`Planning`
+`Validation`
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" valign="top">
+
+### Data
+
+Sistemin durumunu güvenilir şekilde taşıyan katman.
+
+`PostgreSQL`
+`Supabase`
+`SQL`
+`RLS`
+
+</td>
+
+<td width="33%" valign="top">
+
+### Intelligence
+
+Ürünün AI veya veri ile güçlenen kısmı.
+
+`LLM`
+`RAG`
+`ML`
+`Data`
+
+</td>
+
+<td width="33%" valign="top">
+
+### Quality
+
+Sistemin sadece çalışmasını değil, güvenilir çalışmasını hedefleyen katman.
+
+`Testing`
+`Type Safety`
+`Migrations`
+`CI`
 
 </td>
 </tr>
@@ -54,32 +122,109 @@ Testing & Architecture
 
 ---
 
-<div align="center">
+## Product Architecture Mindset
 
-### Tools I Work With
+Bir özellik geliştirirken mümkün olduğunca şu akışı korumaya çalışıyorum:
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,supabase,docker,git&perline=10">
+```text
+Problem
+   ↓
+User Flow
+   ↓
+Domain Rules
+   ↓
+Data Model
+   ↓
+API / Application Logic
+   ↓
+Interface
+   ↓
+Tests
+   ↓
+Observe & Improve
+```
 
-</div>
+Özellikle AI içeren sistemlerde:
+
+```text
+Input
+  ↓
+Interpret
+  ↓
+Preview
+  ↓
+Validate
+  ↓
+Confirm
+  ↓
+Apply
+```
+
+gibi kontrol edilebilir ve kullanıcı onayını koruyan akışlar oluşturmaya çalışıyorum.
 
 ---
 
-## Selected Work
+## What I Care About
 
 <table>
 <tr>
+<td width="50%" valign="top">
 
+**Architecture**
+
+Bir feature'ın hangi katmanda yaşaması gerektiğini anlamak.
+
+**Data Integrity**
+
+Verinin yalnızca saklanmasını değil, doğru sınırlar içinde korunmasını sağlamak.
+
+**Explicit State Changes**
+
+Özellikle AI destekli sistemlerde görünmez veya kontrolsüz mutation'lardan kaçınmak.
+
+</td>
+
+<td width="50%" valign="top">
+
+**Testing**
+
+Sadece happy-path değil, yanlış kullanıcı, stale state ve duplicate action gibi edge-case'leri de doğrulamak.
+
+**Product Thinking**
+
+Teknik kararların kullanıcı deneyimine nasıl yansıdığını anlamak.
+
+**Iteration**
+
+İlk çalışan çözümü son çözüm olarak kabul etmemek.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Selected Systems
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 ### KPSS Koçu
 
-**Study Planning & Coaching Platform**
+**Product Architecture / Software / AI**
 
-KPSS hazırlık sürecini planlama, görev yönetimi, çalışma oturumları ve AI destekli koçluk altında birleştiren aktif ürün.
+Adaptif çalışma planlama, görev yönetimi, çalışma oturumları ve AI destekli koçluğu aynı ürün altında birleştiren sistem.
 
-`TypeScript` `React` `Supabase` `PostgreSQL`
+Odaklandığım alanlar:
 
-[View repository →](https://github.com/Melihll/kpss)
+`Domain Logic`
+`PostgreSQL / RLS`
+`Safe Mutations`
+`Testing`
+`Planning Systems`
+
+[Repository →](https://github.com/Melihll/kpss)
 
 </td>
 
@@ -87,31 +232,39 @@ KPSS hazırlık sürecini planlama, görev yönetimi, çalışma oturumları ve 
 
 ### MERCEK
 
-**AI-Powered Career Platform**
+**AI / Software / Product**
 
-İş ilanlarını ve kariyer hedeflerini analiz ederek gelişim alanlarını ve kariyer yolunu anlamlandırmayı amaçlayan sistem.
+İş ilanları ve kariyer verilerini analiz ederek kullanıcıya anlamlı çıktı üretmeye odaklanan AI destekli sistem.
 
-`Python` `AI` `Backend` `Data`
+Odaklandığım alanlar:
 
-[View repository →](https://github.com/Melihll/mercek-career)
+`LLM Systems`
+`Backend Architecture`
+`Structured Output`
+`Data Processing`
+
+[Repository →](https://github.com/Melihll/mercek-career)
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
 ### RAGsherlock
 
-**RAG & Agent Experiment**
+**AI Architecture / Retrieval**
 
-Retrieval, vector search ve agent tabanlı LLM mimarilerini deneyimlemek için geliştirilen proje.
+RAG ve agent tabanlı sistemlerin nasıl birlikte çalıştığını anlamak için geliştirdiğim deneysel sistem.
 
-`RAG` `LangGraph` `FastAPI` `LLM`
+Odaklandığım alanlar:
 
-[View repository →](https://github.com/Melihll/RAGsherlock)
+`RAG`
+`LangGraph`
+`Retrieval`
+`Vector Databases`
+
+[Repository →](https://github.com/Melihll/RAGsherlock)
 
 </td>
 
@@ -119,32 +272,61 @@ Retrieval, vector search ve agent tabanlı LLM mimarilerini deneyimlemek için g
 
 ### F1 Pit Stop Prediction
 
-**Machine Learning Project**
+**Data / Machine Learning**
 
-Formula 1 yarış verileri üzerinden pit-stop kararlarını tahmin etmeye yönelik makine öğrenmesi çalışması.
+Yarış verilerini kullanarak pit-stop kararlarını tahmin etmeye yönelik ML sistemi.
 
-`Python` `XGBoost` `Data Analysis` `ML`
+Odaklandığım alanlar:
 
-[View repository →](https://github.com/Melihll/f1-pitstop-prediction)
+`Feature Engineering`
+`Model Evaluation`
+`XGBoost`
+`Data Analysis`
+
+[Repository →](https://github.com/Melihll/f1-pitstop-prediction)
 
 </td>
-
 </tr>
 </table>
 
 ---
 
+## Stack by Layer
+
 <div align="center">
 
-### What I'm Working Toward
+| Layer         | Tools                        |
+| ------------- | ---------------------------- |
+| **Interface** | React · Next.js · TypeScript |
+| **Backend**   | Python · FastAPI · APIs      |
+| **Data**      | PostgreSQL · Supabase · SQL  |
+| **AI**        | LLM · RAG · LangGraph · ML   |
+| **Quality**   | Git · Testing · Docker · CI  |
 
-**Build → Understand → Improve → Ship**
+</div>
 
-Gerçek ürünler geliştirerek daha iyi bir yazılımcı olmak,
-AI ve veriyi yazılımın doğal bir parçası olarak kullanmayı öğrenmek.
+---
 
-<br>
+## Current Direction
 
-[LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8)
+```text
+Build real products
+        ↓
+Understand the architecture
+        ↓
+Find weak points
+        ↓
+Improve the system
+        ↓
+Learn the underlying concepts
+        ↓
+Build better
+```
+
+<div align="center">
+
+**Software · AI · Data**
+
+[GitHub](https://github.com/Melihll) · [LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8)
 
 </div>
