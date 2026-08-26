@@ -6,7 +6,7 @@
 
 # Melih Dereli
 
-### `Software · AI · Data`
+### `Product Development · Backend Systems · AI-Enabled Applications`
 
 **Building products to understand systems deeply.**
 
