@@ -1,197 +1,47 @@
 <div align="center">
 
-<img src="./assets/system-flow.gif" width="100%" alt="System Flow">
-
-<br>
+<img src="./assets/system-flow.gif" width="100%" alt="Animated overview of the software development process">
 
 # Melih Dereli
 
-### `Product Development · Backend Systems · AI-Enabled Applications`
-
-**Building products to understand systems deeply.**
-
-[LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8)
-
-</div>
-
-<br>
-
----
-
-## How I Build
-
-Bir ürünü yalnızca çalışan özelliklerden oluşan bir yapı olarak değil, birbirine bağlı sistem katmanları olarak ele almaya çalışıyorum.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### `01 / Interface`
-
-Kullanıcı ile sistem arasındaki katman.
-
-**React · Next.js · TypeScript**
-
-</td>
-
-<td width="33%" valign="top">
-
-### `02 / Application`
-
-Kullanıcı aksiyonlarının ürün akışlarına dönüştüğü katman.
-
-**APIs · Auth · Application Flows**
-
-</td>
-
-<td width="33%" valign="top">
-
-### `03 / Domain`
-
-Ürünün kurallarının ve davranışlarının yaşadığı katman.
-
-**Business Logic · Validation · Planning**
-
-</td>
-</tr>
-
-<tr>
-<td width="33%" valign="top">
-
-### `04 / Data`
-
-Sistemin durumunu güvenilir şekilde taşıyan katman.
-
-**PostgreSQL · Supabase · SQL · RLS**
-
-</td>
-
-<td width="33%" valign="top">
-
-### `05 / Intelligence`
-
-AI ve verinin ürüne değer kattığı katman.
-
-**LLM · RAG · ML · Data**
-
-</td>
-
-<td width="33%" valign="top">
-
-### `06 / Quality`
-
-Sistemin yalnızca çalışmasını değil, güvenilir çalışmasını hedefleyen katman.
-
-**Testing · Type Safety · CI · Migrations**
-
-</td>
-</tr>
-</table>
-
-<br>
-
-```text
-PROBLEM
-   ↓
-USER FLOW
-   ↓
-DOMAIN RULES
-   ↓
-DATA MODEL
-   ↓
-APPLICATION
-   ↓
-INTERFACE
-   ↓
-TEST
-   ↓
-OBSERVE / IMPROVE
-```
-
----
-
-## Selected Systems
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### KPSS Koçu
-
-**Software · Product · AI**
-
-Adaptif çalışma planlama ve koçluk sistemi.
-
-`TypeScript` `React` `PostgreSQL` `Supabase`
-
-**[Repository →](https://github.com/Melihll/kpss)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### MERCEK
-
-**AI · Software · Data**
-
-Kariyer ve iş ilanı verilerini anlamlandıran AI destekli sistem.
-
-`Python` `FastAPI` `PostgreSQL` `LLM`
-
-**[Repository →](https://github.com/Melihll/mercek-career)**
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### RAGsherlock
-
-**AI · Retrieval · Agents**
-
-RAG ve agent mimarilerini araştırmak için geliştirdiğim sistem.
-
-`Python` `LangGraph` `FastAPI` `RAG`
-
-**[Repository →](https://github.com/Melihll/RAGsherlock)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### F1 Pit Stop Prediction
-
-**Data · Machine Learning**
-
-Yarış verileri üzerinden pit-stop kararlarını modelleyen ML çalışması.
-
-`Python` `XGBoost` `Pandas` `Scikit-learn`
-
-**[Repository →](https://github.com/Melihll/f1-pitstop-prediction)**
-
-</td>
-</tr>
-</table>
-
----
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,supabase,docker,git&perline=9">
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-### `BUILD → UNDERSTAND → IMPROVE → SHIP → REPEAT`
-
 **Software · AI · Data**
 
+[LinkedIn](https://www.linkedin.com/in/melihdrl) · [Medium](https://medium.com/@drlmelih8) · [KPSS Koçum](https://kpsskocum.com.tr/)
+
 </div>
+
+I’m a final-year Management Information Systems student at Bandırma Onyedi Eylül University in Türkiye. I build software for real users and study the decisions behind it, from database rules to what happens when a release goes wrong.
+
+## What I’m building
+
+### [KPSS Koçum](https://github.com/Melihll/kpss) · Study planning and session tracking
+
+I built this app around one learner’s daily routine. A single study session can involve a video lecture and a textbook at the same time. The app needs to remember both positions while counting the study time once.
+
+Three questions have shaped the design.
+
+| What could go wrong? | Where to look |
+| --- | --- |
+| A break gets counted as study time. | [Timer logic](https://github.com/Melihll/kpss/blob/develop/apps/web/src/lib/study-session-timer.ts) and [tests](https://github.com/Melihll/kpss/blob/develop/apps/web/src/lib/study-session-timer.test.ts) |
+| A plan becomes outdated before the learner accepts it. | [Planner lifecycle tests](https://github.com/Melihll/kpss/blob/develop/tests/integration/planner-v2-proposal-lifecycle.test.ts) |
+| Another account tries to read a learner’s records. | [PostgreSQL row-level security tests](https://github.com/Melihll/kpss/blob/develop/tests/integration/auth-rls.test.ts) |
+
+Built with React, TypeScript, Supabase and PostgreSQL. [Explore the interface with sample data](https://github.com/Melihll/kpss/tree/develop/docs/product/ux-lab-evidence/coach-visual-polish).
+
+## Other projects
+
+**[F1 pit stop prediction](https://github.com/Melihll/f1-pitstop-prediction)** · Python, XGBoost, Streamlit
+
+I used lap data to predict whether a driver would pit on the next lap. The [evaluation](https://github.com/Melihll/f1-pitstop-prediction/blob/main/figures/XGBosst.png) shows why an alert system can catch most stops and still produce too many false alarms.
+
+**[RAGsherlock](https://github.com/Melihll/RAGsherlock)** · Python, FastAPI, LangGraph, Chroma
+
+An interactive mystery where each suspect has a separate collection of memories. The [retrieval tool](https://github.com/Melihll/RAGsherlock/blob/main/graph/nodes.py) looks up relevant details as the player asks questions.
+
+**[MERCEK Career](https://github.com/Melihll/mercek-career)** · FastAPI, React, TypeScript
+
+An experiment in turning a job listing into interview questions and a focused study plan.
+
+## What I’m learning
+
+I’m working through Harvard’s CS50 SQL course and exploring how to release cloud applications safely. My next question is how to detect a broken user workflow early enough to stop a rollout.
